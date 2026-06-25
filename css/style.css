@@ -31,7 +31,7 @@ a {
    1. HEADER E NAVEGAÇÃO
    ========================================= */
 .top-bar {
-    background-color: var(--vermelho-marca);
+    background-color: #FFFFFF;
     color: var(--branco);
     display: flex;
     justify-content: space-between;
